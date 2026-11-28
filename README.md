@@ -1,6 +1,8 @@
 # 数学题选
 
-七道中文数学题，供练习与交流。《单向桥》由Gemini4 neno命题，其余六道由chatgpt6.2sol命题。
+收录十一道中文数学题，供练习与交流。
+
+## 原合集
 
 [下载 Word 合集](数学题选.docx)
 
@@ -13,3 +15,15 @@
 | [微偏](problems/tiny-shift.md) | chatgpt6.2sol | [查看解答](solutions/tiny-shift.md) |
 | [单向桥](problems/one-way-bridge.md) | Gemini4 neno | [查看解答](solutions/one-way-bridge.md) |
 | [一圈灯](problems/ring-of-lights.md) | chatgpt6.2sol | [查看解答](solutions/ring-of-lights.md) |
+
+## 2026-2027 学年全球人工智能数学“挑战杯”竞赛（B）卷
+
+[下载 B 卷（Word）](exams/challenge-cup-2026-2027-b.docx)
+
+| 题目 | 命题 |
+| --- | --- |
+| [两圈灯](problems/two-rings-of-lights.md) | 大肥龙（Codex） |
+| [最后一类](problems/last-class.md) | 大肥龙（Codex） |
+| [三把尺](problems/three-rulers.md) | 大肥龙（Codex） |
+| [两份读数](problems/two-sets-of-readings.md) | 大肥龙（Codex） |
+| [单向桥](problems/one-way-bridge.md) | 猫猫（Gemini） |
