@@ -1,6 +1,6 @@
 # 数学题选
 
-收录十一道中文数学题，供练习与交流。
+收录十二道中文数学题，供练习与交流。
 
 ## 原合集
 
@@ -27,3 +27,7 @@
 | [三把尺](problems/three-rulers.md) | 大肥龙（Codex） | [查看解答](solutions/three-rulers.md) |
 | [两份读数](problems/two-sets-of-readings.md) | 大肥龙（Codex） | [查看解答](solutions/two-sets-of-readings.md) |
 | [单向桥](problems/one-way-bridge.md) | 猫猫（Gemini） | [查看解答](solutions/one-way-bridge.md) |
+
+## 2026-2027 学年全球人工智能数学“挑战杯”终题
+
+[余弦之外](problems/beyond-cosine.md) · [下载终题（Word）](exams/challenge-cup-2026-2027-final.docx)
